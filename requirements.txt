@@ -1,0 +1,4 @@
+rapidocr-onnxruntime
+onnxruntime
+opencv-contrib-python
+numpy
